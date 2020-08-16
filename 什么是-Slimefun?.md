@@ -60,6 +60,7 @@ The project remained somewhat active and was maintained this way for years. [Man
 这个 discord 服务器人数激增, 于 **2020 年一月** 人数突破 1000 人.
 
 During **2019** TheBusyBiscuit slowly started to get back into more active development of Slimefun, mainly focusing on code quality and performance improvements together with Walshy (@WalshyDev).
+
 **2020 年** 新冠病毒疫情期间，开发频率有所增加，疫情导致了许多人安全的宅在家里，并且还有很多空闲的时间，因为全球各地的学校，工作场所
 都关门了。
 In **April of 2020**, we held our first [Addon Jam](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addon-Jam-2020) in which 6 people participated by developing their own Slimefun Addon which was then judged by TheBusyBiscuit and Walshy.
