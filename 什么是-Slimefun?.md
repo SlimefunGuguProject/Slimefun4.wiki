@@ -30,15 +30,15 @@ Slimefun4 本体提供了远远超过 400 种物品和方块.
 请记住, Slimefun4 是一个社区型项目, 不仅是由一个人或一群人维护的.
 所以更新的频率非常不规律.
 
-But if you are looking for even more Slimefun-content, then you should check out some of [Slimefun's Addons](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addons).
-You can of course add your own content to Slimefun and make a Pull Request, it has to be reviewed and approved though.
-It is much faster and also recommended to develop an Addon instead.
+但是如果你想扩充 Slimefun 的内容, 不妨去看看 [Slimefun 扩展列表](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addons).
+当然，你也可以通过提交 Pull Request 来添加自己的内容, 但是必须要通过审核与批准。
+我们推荐您去开发属于你自己的扩展，因为这样会更快一些。
 
-## Slimefun's Story
-Slimefun is a Bukkit plugin that was developed by mrCookieSlime in **2013**, the goal was simple: Making Bukkit Servers feel like modern modpacks without the hassle of installing any actual mods.
-At the **end of 2013** Slimefun2 was released. It featured researches, a proper Slimefun Guide, armor, weapons and many more items that helped you survive Minecraft.
+## Slimefun 的历史
+Slimefun 是由 mrCookieSlime 在 **2013** 年开发出的一款 Bukkit 插件, 目标很简单: 使一些 Bukkit 服务器拥有玩模组服的体验，并且不用安装任何模组。
+**2013 年末** Slimefun2 发布. 它包括了研究系统, Slimefun 使用指南, 装备, 武器与一些更多的物品，它们能帮你在 Minecraft 中更易于生存。
 
-One year later, in **2014**, Slimefun3 saw light of the day.
+一年后, 也就是 **2014** 年, Slimefun3 问世。
 Slimefun3 had a much more technical theme, featuring miners, solar panels, electrical machines, backpacks and much more.
 Many Servers jumped onto the hype, adapting this plugin for their Survival, Towny, Factions or even Skyblock Servers.
 Slimefun3 was around for quite a while.
