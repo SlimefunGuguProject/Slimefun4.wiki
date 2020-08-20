@@ -44,27 +44,25 @@ Slimefun3 拥有了更多的科技相关主题, 例如矿机, 太阳能板, 电�
 Slimefun3 发布了很长一段时间。
 
 在 **2015年年中**, mrCookieSlime 开了个自己的 Minecraft 服务器: "Cookie's Realm".
-At the end of the year, the fourth iteration of Slimefun (Slimefun4) was available for Beta-Testing, exclusive for Cookie's Realm at first.
-Slimefun4 added tons of new elements: item transportation, energy networks, nuclear reactors, GPS and satellite systems, little programmable androids that can mine or farm.
-There is just too much too list.
-This version of Slimefun was released to the public in **April of 2016**.
-The source code to Slimefun4 was also made publicly available on GitHub, it is now open-source!
+在这一年的年底，SlimeFun的第四代（SlimeFun4）开始了Beta测试，最初仅限于Cookie的领域。Slimefun4增加了许多新元素：物品运输，能源网络，核反应堆，GPS和卫星系统，还有少量可编程的开采和耕作机器人。
+这个更新内容的列表太长了
+SlimeFun的这个版本在 **2016年4月** 向公众发行。SlimeFun4的源码也已经在GitHub上公开提供，它现在是开源的了！
 
-In late **2016** mrCookieSlime announced his retirement.
-He now goes by the name of TheBusyBiscuit and pursued his interests in video game development.
-Slimefun4 is still available for download and well-maintained by the public community that has been built around the plugin over the years.
-TheBusyBiscuit still reviews code proposed by community contributors and does a little maintenance on the plugin here and there.
-The project remained somewhat active and was maintained this way for years. [Many people](https://github.com/TheBusyBiscuit/Slimefun4/graphs/contributors) have contributed to the project during this time. 
+在 **2016年** 的晚些时候，mrCookieSlime宣布退休。
+现在，他改名为TheBusyBiscuit，并一直致力于电子游戏开发。
+Slimefun4仍然可以下载，并且由多年来围绕该插件构建的社区进行了很好的维护。
+TheBusyBiscuit仍在审查由社区贡献者提交的代码，并在各处对插件进行一些维护。
+该项目仍然比较活跃，并且在多年间保持着这种方式。[许多人](https://github.com/TheBusyBiscuit/Slimefun4/graphs/contributors)在此期间为该项目做出了贡献。
 
 **2019年年初** - 在收到过许多关于 Slimefun 的请求后 - TheBusyBiscuit 创建了官方 Slimefun discord 服务器.
 这个 discord 服务器人数激增, 于 **2020 年一月** 人数突破 1000 人.
 
-During **2019** TheBusyBiscuit slowly started to get back into more active development of Slimefun, mainly focusing on code quality and performance improvements together with Walshy (@WalshyDev).
+在 **2019年** TheBusyBiscuit 逐渐开始回到对SlimeFun的积极开发，和Walshy (@WalshyDev)一起致力于改善代码质量和性能。
 
 **2020 年** 新冠病毒疫情期间，开发频率有所增加，疫情导致了许多人安全的宅在家里，并且还有很多空闲的时间，因为全球各地的学校，工作场所
 都关门了。
-In **April of 2020**, we held our first [Addon Jam](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addon-Jam-2020) in which 6 people participated by developing their own Slimefun Addon which was then judged by TheBusyBiscuit and Walshy.
-Meanwhile our discord server has reached 2,000 members at the beginning of **June in 2020**.
-Slimefun is still vivid and alive and has an incredible community behind and around it.
+在 **2020年4月**， 我们举办了我们的第一个 [Addon Jam](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addon-Jam-2020) 其中有6人参加了他们自己的Slimefun Addon的开发，然后由TheBusyBiscuit和Walshy进行了评审。
+于此同时，到**2020年6月**初，我们的discord服务器成员数量已达到2000个。
+Slimefun仍然活跃，因为在它的背后和周围都有一个令人难以置信的社区。
 
 *未完待续...*
