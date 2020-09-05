@@ -1,4 +1,4 @@
-## Overview
+## 总览
 * [什么是 Slimefun?](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Slimefun-in-a-nutshell)
 * [如何安装 Slimefun](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Installing-Slimefun)
 * [入门](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Getting-Started)
