@@ -10,7 +10,7 @@
 
 ## 其他插件
 * [Slimefun 4 扩展列表](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Addons)
-* [开发属于你自己的扩展](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Developer-Guide)
+* [Slimefun 4 扩展编写教程](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Developer-Guide)
 * [支持的保护插件](https://github.com/TheBusyBiscuit/Slimefun4/wiki/Protection-Plugins)
 
 ## 分类
