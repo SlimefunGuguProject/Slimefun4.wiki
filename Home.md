@@ -1,1 +1,1 @@
-Welcome to the Slimefun4 wiki!
+请访问: [https://slimefun.guizhanss.wiki/](https://slimefun.guizhanss.wiki/)
