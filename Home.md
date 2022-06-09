@@ -1,1 +1,1 @@
-请访问: [https://slimefun.guizhanss.wiki/](https://slimefun.guizhanss.wiki/)
+请访问: [https://slimefun-wiki.guizhanss.cn/](https://slimefun-wiki.guizhanss.cn/)
